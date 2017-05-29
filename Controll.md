@@ -1,2 +1,2 @@
-moving: arrows<br>
+moving:  arrows<br>
 shooting: space
